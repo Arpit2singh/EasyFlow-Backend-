@@ -1,0 +1,54 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# IDE - Antigravity/IntelliJ
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+*.code-workspace
+
+# Eclipse (in case)
+.apt_generated/
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Environment / secrets - IMPORTANT
+.env
+.env.local
+application-local.properties
+application-secrets.properties
+**/application.properties
+!**/application.example.properties
+
+# Compiled class files
+*.class
+
+# Package files
+*.jar
+*.war
+!.mvn/wrapper/maven-wrapper.jar
+
+# Build artifacts
+build/
+out/
+
+# JVM crash logs
+hs_err_pid*
+replay_pid*
